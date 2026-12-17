@@ -24,5 +24,5 @@ dewi@ygga.test (customer) has the same password, and rizky@ygga.test is a deacti
 
 ## Architecture
 
-Standalone app: the data lives in a local SQLite database on the phone (same six tables as db_ygga.sql). All business
+Standalone app: the data lives in a local SQLite database on the phone (same six tables as db_ygga.sql from https://github.com/Nokuta/YGGA). All business
 rules are in `lib/data/repository.dart`.
